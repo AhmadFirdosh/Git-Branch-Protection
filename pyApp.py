@@ -17,5 +17,5 @@ def modulus(a, b):
 print("Addition:", addition(40, 10))
 print("Subtraction:", subtraction(20, 10))
 print("Multiplication:", multiplication(20, 10))
-print("Division:", division(20, 10))
+print("Division:", division(30, 20))
 print("Modulus:", modulus(20, 10))
